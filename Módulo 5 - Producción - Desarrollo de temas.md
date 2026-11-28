@@ -16,7 +16,7 @@ Material base para armar las presentaciones y las demos del Módulo 5. Sigue con
 
 Distribución en dos clases, con dos presentaciones cada una:
 
-- **Clase 9** · [Seguridad, identidad y guardrails](Clase%209/Seguridad,%20identidad%20y%20guardrails%20-Presentacion.html) (Unidad 1) y [Confiabilidad e idempotencia](Clase%209/Confiabilidad%20e%20idempotencia%20-Presentacion.html) (Unidad 2).
+- **Clase 9** · [Seguridad, identidad y guardrails](Clase%209/Seguridad,%20identidad%20y%20guardrails%20-Presentacion.html) (Unidad 1) y [Confiabilidad e idempotencia](Clase%209/Confiabilidad%20e%20idempotencia%20-Presentacion.html) (Unidad 2). Aplicación: [Aurora Turnos](Clase%209/Aurora%20Turnos/README.md), un sistema de turnos médicos real con un agente que trabaja por detrás (modelo local para lo clínico, NVIDIA con seudónimos para lo administrativo).
 - **Clase 10** · [Observabilidad y trazabilidad](Clase%2010/Observabilidad%20y%20trazabilidad%20-Presentacion.html) (Unidad 3) y [Evaluación, versionado y producción](Clase%2010/Evaluación,%20versionado%20y%20producción%20-Presentacion.html) (Unidades 4 y 5: evaluar y versionar es lo que hace posible el pase a producción y el rollback).
 
 ---

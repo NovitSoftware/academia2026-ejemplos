@@ -1,0 +1,9 @@
+# Servidor de correo para desarrollo: recibe por SMTP en el puerto 2525 y muestra los mails en http://localhost:8026.
+services:
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: aurora-mailpit
+    ports:
+      - "2525:1025"
+      - "8026:8025"
+    restart: unless-stopped
