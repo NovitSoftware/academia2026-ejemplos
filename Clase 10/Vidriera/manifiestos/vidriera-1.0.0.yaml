@@ -1,0 +1,25 @@
+# Manifiesto de despliegue: la combinación exacta de modelo, prompts, configuración, índice y guardrails.
+# Una versión publicada no se modifica: para cambiar algo, se publica otra versión.
+agente: vidriera-preguntas
+version: 1.0.0
+fecha: 2026-11-10
+descripcion: Primera versión en producción. Todo con el modelo local y un prompt básico.
+modelo:
+  principal: { proveedor: ollama, modelo: "qwen3.5:4b" }
+  fallback: []
+prompts:
+  sistema: sistema@1.0.0
+  tools: tools@1.0.0
+config:
+  temperatura: 0.3
+  max_pasos: 6
+  max_tokens: 400
+rag:
+  indice: politicas-2026-12-01
+  embeddings: bge-m3
+  top_k: 3
+guardrails:
+  entrada: entrada@1.0.0
+  salida: salida@1.0.0
+  dlp: dlp@1.0.0
+precios: precios-2026-12-01

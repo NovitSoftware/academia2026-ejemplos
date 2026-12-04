@@ -1,0 +1,22 @@
+# Telemetría de Vidriera: grafana/otel-lgtm trae el collector OTLP, Prometheus (métricas), Loki (logs), Tempo (trazas) y Grafana.
+# La aplicación corre en el equipo (dotnet run) y manda la telemetría a localhost:4328 (OTLP/HTTP).
+services:
+  otel-lgtm:
+    image: grafana/otel-lgtm:0.41.2
+    container_name: vidriera-lgtm
+    ports:
+      - "3020:3000"   # Grafana (sin login)
+      - "4327:4317"   # OTLP gRPC
+      - "4328:4318"   # OTLP HTTP
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: "Admin"
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /otel-lgtm/vidriera-dashboards/vidriera.json
+    volumes:
+      - ./grafana/dashboards:/otel-lgtm/vidriera-dashboards:ro
+      - ./grafana/vidriera.yaml:/otel-lgtm/grafana/conf/provisioning/dashboards/vidriera.yaml:ro
+      - lgtm:/data
+    restart: unless-stopped
+volumes:
+  lgtm:

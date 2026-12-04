@@ -1,0 +1,26 @@
+# Manifiesto de despliegue: la combinación exacta de modelo, prompts, configuración, índice y guardrails.
+# Una versión publicada no se modifica: para cambiar algo, se publica otra versión.
+agente: vidriera-preguntas
+version: 2.1.0
+fecha: 2026-12-04
+descripcion: Mismo modelo que la 2.0.0. Se ajustó el prompt para que derive menos al vendedor y sea más comercial.
+modelo:
+  principal: { proveedor: nvidia, modelo: "nvidia/nemotron-3.5-super-vl-120b-a12b" }
+  fallback:
+    - { proveedor: ollama, modelo: "qwen3.5:4b" }
+prompts:
+  sistema: sistema@2.1.0
+  tools: tools@1.0.0
+config:
+  temperatura: 0
+  max_pasos: 6
+  max_tokens: 400
+rag:
+  indice: politicas-2026-12-01
+  embeddings: bge-m3
+  top_k: 3
+guardrails:
+  entrada: entrada@1.0.0
+  salida: salida@1.0.0
+  dlp: dlp@1.0.0
+precios: precios-2026-12-01

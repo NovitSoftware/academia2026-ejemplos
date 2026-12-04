@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidriera · tecnología y hogar</title>
+<link rel="icon" href="/static/isotipo-blanco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/novit.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="/static/logo-blanco.png" alt="Novit">
+  <div class="sep"></div>
+  <div class="titulo"><b>Vidriera</b><span>Tecnología y hogar · preguntas respondidas por un agente</span></div>
+  <img class="wm" src="/static/isotipo-blanco.png" alt="">
+  <nav class="der secciones" id="secciones">
+    <a href="#/tienda" data-s="tienda"><svg class="ic"><use href="/static/iconos.svg#i-store"/></svg>Tienda</a>
+    <a href="#/vendedor" data-s="vendedor"><svg class="ic"><use href="/static/iconos.svg#i-person"/></svg>Vendedor<span class="n" id="n-derivadas" hidden></span></a>
+    <a href="#/operacion" data-s="operacion"><svg class="ic"><use href="/static/iconos.svg#i-sliders"/></svg>Operación</a>
+  </nav>
+</header>
+<div id="raiz"></div>
+<div class="modal" id="modal" hidden><div class="caja" id="modal-caja"></div></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "version": "precios-2026-12-01",
+  "unidad": "USD por millón de tokens",
+  "nota": "Tabla de referencia para calcular el costo al registrar cada llamada. Los modelos locales no tienen costo por token: el costo es el equipo.",
+  "modelos": {
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "entrada": 0.2,
+      "salida": 0.8,
+      "cache": 0.02
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "entrada": 0.6,
+      "salida": 2.4,
+      "cache": 0.06
+    },
+    "qwen3.5:4b": {
+      "entrada": 0,
+      "salida": 0,
+      "cache": 0
+    },
+    "qwen3.5:9b": {
+      "entrada": 0,
+      "salida": 0,
+      "cache": 0
+    }
+  }
+}

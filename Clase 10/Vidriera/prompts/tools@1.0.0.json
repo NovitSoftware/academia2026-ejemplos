@@ -1,0 +1,22 @@
+[
+  { "type": "function", "function": {
+      "name": "ver_ficha",
+      "description": "Devuelve la ficha de un producto: título, precio, garantía, descripción y atributos técnicos.",
+      "parameters": { "type": "object", "properties": { "producto_id": { "type": "string", "description": "Código del producto, por ejemplo VD-1001" } }, "required": ["producto_id"] } } },
+  { "type": "function", "function": {
+      "name": "consultar_stock",
+      "description": "Devuelve el stock total de un producto y el stock de cada variante (color).",
+      "parameters": { "type": "object", "properties": { "producto_id": { "type": "string" } }, "required": ["producto_id"] } } },
+  { "type": "function", "function": {
+      "name": "calcular_envio",
+      "description": "Calcula el costo y la fecha estimada de entrega de un producto a un código postal argentino, según la política de envíos vigente.",
+      "parameters": { "type": "object", "properties": { "producto_id": { "type": "string" }, "codigo_postal": { "type": "string", "description": "Código postal de 4 dígitos (o CPA)" } }, "required": ["producto_id", "codigo_postal"] } } },
+  { "type": "function", "function": {
+      "name": "buscar_politicas",
+      "description": "Busca en las políticas de la tienda (envíos, devoluciones, garantía, medios de pago, facturación, retiro, comunicación). Cada resultado dice si está vigente.",
+      "parameters": { "type": "object", "properties": { "consulta": { "type": "string", "description": "Qué buscar, en pocas palabras" } }, "required": ["consulta"] } } },
+  { "type": "function", "function": {
+      "name": "derivar_al_vendedor",
+      "description": "Deja la pregunta para que la responda una persona del equipo de ventas. Usala cuando la respuesta no está en la ficha, el stock, el envío ni las políticas.",
+      "parameters": { "type": "object", "properties": { "motivo": { "type": "string", "description": "Por qué no se puede responder con los datos disponibles" } }, "required": ["motivo"] } } }
+]
